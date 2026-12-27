@@ -1,0 +1,17 @@
+# AbuAyoub fingerprint (served from M-G-MG/mgroot).
+# Swap this file to rotate the Pixel fingerprint for every device — the module
+# fetches it every ~15 min and on each Action, exactly like keybox.xml. Keep the
+# identity lines; the module adds its own spoof flags.
+MANUFACTURER=Google
+MODEL=Pixel 6a
+FINGERPRINT=google/bluejay_beta/bluejay:CANARY/ZP11.261120.006/17159518:user/release-keys
+BRAND=google
+PRODUCT=bluejay_beta
+DEVICE=bluejay
+RELEASE=CANARY
+ID=ZP11.261120.006
+INCREMENTAL=17159518
+TYPE=user
+TAGS=release-keys
+SECURITY_PATCH=2026-12-05
+DEVICE_INITIAL_SDK_INT=32
